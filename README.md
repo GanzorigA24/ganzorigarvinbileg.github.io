@@ -2,7 +2,7 @@
 
 Personal portfolio showcasing my hands-on experience in software quality assurance, manual testing, test automation, API testing, and game QA.
 
-**Live Website:** https://ganzorigarvinbileg.github.io/
+**Live Website:** https://ganzoriga24.github.io/ganzorigarvinbileg.github.io
 
 ## About
 
