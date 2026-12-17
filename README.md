@@ -1,63 +1,116 @@
 # Ganzorig Arvinbileg | QA Engineer Portfolio
 
-Personal portfolio showcasing my hands-on experience in software quality assurance, manual testing, test automation, API testing, and game QA.
+Personal portfolio showcasing hands-on experience in software quality assurance, including manual testing, exploratory testing, test automation, API testing, and game QA.
 
-**Live Website:** https://ganzoriga24.github.io/ganzorigarvinbileg.github.io
+**Live Website:** [ganzoriga24.github.io/ganzorigarvinbileg.github.io](https://ganzoriga24.github.io/ganzorigarvinbileg.github.io/)
 
-## About
+## About Me
 
-I'm a Computer Science student focused on software quality assurance. I work on practical testing projects involving web applications, Android applications, and Unity games.
+I'm a Computer Science student at Saint Cloud State University, expecting to graduate in May 2027. I'm focused on building a career in software quality assurance through practical testing projects.
 
-My work includes designing test cases, exploring application behavior, documenting defects, investigating root causes, verifying fixes, and writing automated tests.
+My experience includes testing web applications, Android applications, and Unity games. I enjoy exploring application behavior, identifying unexpected results, investigating root causes, documenting defects, verifying fixes, and creating automated tests.
+
+I'm currently seeking an entry-level QA Engineer opportunity where I can continue developing my testing and automation skills.
+
+## QA Portfolio Overview
+
+Across my three featured projects, I have worked on:
+
+- **97 test cases** across web, mobile, and game QA projects
+- **27 automated test executions** across UI and API testing
+- **10 Crownfall bugs** fixed and individually retested
+
+These numbers represent work across separate projects. Automated executions are not the same as unique test cases.
 
 ## Technical Skills
 
-- **Manual Testing:** Functional, exploratory, regression, and cross-browser testing
+- **Manual Testing:** Functional, exploratory, regression, cross-browser, and UI testing
 - **Automation:** Playwright, TypeScript, JavaScript, Page Object Model
-- **API Testing:** Postman, REST API validation, HTTP status codes
-- **Game QA:** Unity, C#, gameplay testing, defect investigation
-- **Tools:** Git, GitHub, GitHub Actions, Linux
+- **API Testing:** Postman, REST API testing, HTTP status codes, response validation
+- **Game QA:** Unity, C#, gameplay testing, bug investigation, regression testing
+- **Tools & Workflow:** Git, GitHub, GitHub Actions, Linux, VS Code
 - **Programming:** Java, C#, JavaScript, TypeScript, SQL fundamentals
 
-## Featured Projects
+## Featured QA Projects
 
 ### 1. Crownfall — Game QA Project
 
-A 2D fantasy strategy game built with Unity and tested through structured gameplay and regression testing.
+A 2D fantasy strategy game built with Unity. I use this project to practice structured game testing, gameplay validation, defect investigation, and regression testing.
 
-- 24 test cases
-- 10 bug reports
-- 24/24 regression checks passed
+**Testing Results:**
+- 24 test cases designed and executed
+- 10 bugs identified and documented during initial testing
+- All 10 original reported bugs fixed and individually retested
+- 24/24 test cases passed during the regression run
 
-**Technologies:** Unity, C#, Manual Testing, Bug Reporting
+**Example QA Work:**
+- Investigated an enemy targeting issue involving player miners.
+- Found a missing component that affected enemy target detection.
+- Fixed and retested the issue.
+- Investigated and fixed a recruitment issue that prevented replacement swordsmen from spawning after a unit died.
 
-Repository: https://github.com/GanzorigA24/Crownfall
+One separate enemy AI target-prioritization issue remains documented as open.
+
+**Technologies:** Unity, C#, Manual Testing, Regression Testing, Bug Reporting
+
+**Repository:** [Crownfall](https://github.com/GanzorigA24/Crownfall)
 
 ### 2. OrangeHRM — Web QA Portfolio
 
-Manual and automated testing of the OrangeHRM demo application, covering authentication, employee management, UI workflows, and API behavior.
+Manual and automated testing of the OrangeHRM demo application. Testing covers authentication, employee management, user workflows, and API behavior.
 
-- 53 manual test cases
-- 51 passed and 2 blocked
-- 8 UI tests executed across Chromium, Firefox, and WebKit
+**Testing Results:**
+- 53 manual test cases across 15 modules
+- 51 passed, 2 blocked, and 0 failed
+- 8 UI automation test cases executed across Chromium, Firefox, and WebKit
 - 3 API tests
-- 27/27 automated executions passed
+- 27/27 total automated executions passed
 
-**Technologies:** Playwright, TypeScript, API Testing, Postman
+The two blocked manual cases required roles or permissions that were not available in the hosted demo account.
 
-Repository: https://github.com/GanzorigA24/OrangeHRM_QA_Portfolio
+**Automation Approach:**
+- Playwright with TypeScript
+- Page Object Model (POM)
+- Cross-browser testing
+- API response and HTTP status validation
 
-### 3. Navch — Mobile QA Portfolio
+**Technologies:** Playwright, TypeScript, Postman, REST API Testing
 
-Exploratory and manual testing of an Android marketplace application.
+**Repository:** [OrangeHRM QA Portfolio](https://github.com/GanzorigA24/OrangeHRM_QA_Portfolio)
 
-- 20 test cases
+### 3. Navch — Android Mobile QA Portfolio
+
+Manual and exploratory testing of an Android marketplace application using an Android Studio Emulator.
+
+**Testing Results:**
+- 20 test cases designed and executed
 - 5 passed and 15 failed
-- 10 documented bug reports
+- 10 defects documented
 
-**Focus Areas:** Authentication, products, cart, address handling, checkout, and profile behavior.
+Some failed test cases are related to the same underlying defect.
 
-Repository: https://github.com/GanzorigA24/Navch_QA_Portfolio
+**Focus Areas:**
+- User authentication
+- Product browsing
+- Shopping cart behavior
+- Address management
+- Checkout and payment
+- Profile updates
+- Input validation and application stability
+
+**Technologies:** Android Studio Emulator, Manual Testing, Exploratory Testing, Bug Reporting
+
+**Repository:** [Navch QA Portfolio](https://github.com/GanzorigA24/Navch_QA_Portfolio)
+
+## My QA Testing Approach
+
+I follow a structured testing process across my projects:
+
+1. **Explore:** Understand the application and its main features.
+2. **Design:** Create test scenarios and test cases based on expected behavior.
+3. **Execute:** Perform manual tests and automated checks.
+4. **Report:** Document defects with steps to reproduce, expected results, actual results, and evidence.
+5. **Verify:** Retest fixes and perform regression testing to check for side effects.
 
 ## Technologies Used for This Website
 
@@ -65,17 +118,24 @@ Repository: https://github.com/GanzorigA24/Navch_QA_Portfolio
 - CSS3
 - JavaScript
 - Google Fonts
+- Git and GitHub
 - GitHub Pages
 
 ## Contact
 
-- **Email:** ganzorigarvinbileg1@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/
-- **GitHub:** https://github.com/GanzorigA24
+- **Email:** [ganzorigarvinbileg1@gmail.com](mailto:ganzorigarvinbileg1@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ganzorig-arvinbileg-3bb9a3337](https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/)
+- **GitHub:** [github.com/GanzorigA24](https://github.com/GanzorigA24)
+- **Portfolio:** [Visit my website](https://ganzoriga24.github.io/ganzorigarvinbileg.github.io/)
 
 ## Run Locally
 
-1. Clone this repository.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/GanzorigA24/ganzorigarvinbileg.github.io.git
+   ```
+
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
@@ -83,4 +143,6 @@ No build tools or package installation are required.
 
 ## Deployment
 
-This portfolio is hosted using GitHub Pages from the `main` branch and the repository root directory.
+This portfolio is hosted using GitHub Pages.
+
+The website is deployed from the `main` branch using the repository root directory as the publishing source.
