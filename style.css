@@ -164,8 +164,8 @@ a {
 
 .avatar {
   display: block;
-  width: 142px;
-  height: 142px;
+  width: 156px;
+  height: 156px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center 28%;
@@ -819,8 +819,8 @@ a {
   }
 
   .avatar {
-    width: 125px;
-    height: 125px;
+    width: 138px;
+    height: 138px;
   }
 
   .nav {
@@ -908,8 +908,8 @@ a {
   }
 
   .avatar {
-    width: 112px;
-    height: 112px;
+    width: 124px;
+    height: 124px;
   }
 
   .hero h1 {
@@ -1010,8 +1010,8 @@ a {
   }
 
   .avatar {
-    width: 104px;
-    height: 104px;
+    width: 114px;
+    height: 114px;
   }
 
   .hero h1 {
