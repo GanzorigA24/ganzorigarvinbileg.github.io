@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ganzorig Arvinbileg — QA Engineer portfolio. Manual testing, Playwright automation, API testing, and game QA." />
+
+  <meta
+    name="description"
+    content="Ganzorig Arvinbileg — QA Engineer portfolio. Manual testing, Playwright automation, API testing, mobile QA, and game testing."
+  />
+
   <meta name="theme-color" content="#090909" />
 
   <title>Ganzorig Arvinbileg | QA Engineer</title>
@@ -11,14 +16,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-  <!-- Navigation -->
+  <!-- NAVIGATION -->
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main navigation">
 
@@ -30,7 +38,8 @@
 
         <a
           class="nav-hire"
-          href="mailto:ganzorigarvinbileg1@gmail.com?subject=QA%20Opportunity%20Inquiry">
+          href="mailto:ganzorigarvinbileg1@gmail.com?subject=QA%20Opportunity%20Inquiry"
+        >
           HIRE ME
         </a>
 
@@ -40,14 +49,17 @@
         class="menu-toggle"
         aria-label="Toggle navigation"
         aria-expanded="false"
-        type="button">
+        type="button"
+      >
         ☰
       </button>
 
       <div class="nav-links">
         <a href="#about">About</a>
+        <a href="#approach">Approach</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#investigations">Bug Analysis</a>
         <a href="#experience">Background</a>
         <a href="#contact">Contact</a>
       </div>
@@ -55,15 +67,16 @@
     </nav>
   </header>
 
+
   <main id="top">
 
-    <!-- Hero -->
+    <!-- HERO -->
     <section class="hero wrap">
 
       <img
         class="avatar"
         src="assets/profile-photo.png"
-        alt="Professional portrait of Ganzorig Arvinbileg"
+        alt="Portrait of Ganzorig Arvinbileg"
       />
 
       <p class="eyebrow">QA ENGINEER · SEATTLE, WA</p>
@@ -90,6 +103,14 @@
           View Projects <span>↗</span>
         </a>
 
+        <a
+          class="btn btn-outline"
+          href="assets/Ganzorig_Arvinbileg_Resume.pdf"
+          download
+        >
+          Download Resume ↓
+        </a>
+
         <a class="btn btn-outline" href="#contact">
           Contact Me
         </a>
@@ -98,15 +119,19 @@
 
       <div class="social-links">
 
-        <a href="https://github.com/GanzorigA24"
-           target="_blank"
-           rel="noreferrer">
+        <a
+          href="https://github.com/GanzorigA24"
+          target="_blank"
+          rel="noreferrer"
+        >
           GitHub ↗
         </a>
 
-        <a href="https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/"
-           target="_blank"
-           rel="noreferrer">
+        <a
+          href="https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/"
+          target="_blank"
+          rel="noreferrer"
+        >
           LinkedIn ↗
         </a>
 
@@ -120,7 +145,53 @@
     </section>
 
 
-    <!-- About -->
+    <!-- QA STATISTICS -->
+    <section class="stats-section">
+      <div class="wrap">
+
+        <div class="section-heading">
+          <p class="eyebrow">QA AT A GLANCE</p>
+          <h2>Practical Testing Experience</h2>
+        </div>
+
+        <div class="metric-grid">
+
+          <article class="metric-card">
+            <span class="metric-number">97</span>
+            <h3>Test Cases</h3>
+            <p>
+              Created and executed across three QA projects.
+            </p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-number">27/27</span>
+            <h3>Automation Executions Passed</h3>
+            <p>
+              Playwright UI and API test executions in OrangeHRM.
+            </p>
+          </article>
+
+          <article class="metric-card">
+            <span class="metric-number">10</span>
+            <h3>Crownfall Bugs Fixed</h3>
+            <p>
+              Initial defects fixed and individually retested.
+            </p>
+          </article>
+
+        </div>
+
+        <p class="metrics-note">
+          Metrics combine independent portfolio projects.
+          Automated executions are not the same as unique test cases.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
     <section class="section" id="about">
       <div class="narrow">
 
@@ -157,13 +228,81 @@
     </section>
 
 
-    <!-- Skills -->
+    <!-- TESTING APPROACH -->
+    <section class="section" id="approach">
+      <div class="wrap">
+
+        <div class="section-heading">
+          <p class="eyebrow">MY WORKFLOW</p>
+          <h2>How I Approach Testing</h2>
+
+          <p class="section-subtitle">
+            A structured process I use to understand applications,
+            find defects, and verify software quality.
+          </p>
+        </div>
+
+        <div class="process-grid">
+
+          <article class="process-step">
+            <span class="process-number">01</span>
+            <h3>Explore</h3>
+            <p>
+              Understand the application, its features,
+              user workflows, and potential problem areas.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">02</span>
+            <h3>Design</h3>
+            <p>
+              Create test scenarios and test cases
+              with clear steps and expected results.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">03</span>
+            <h3>Execute</h3>
+            <p>
+              Perform manual, exploratory, API,
+              and automated testing.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">04</span>
+            <h3>Report</h3>
+            <p>
+              Document defects with reproduction steps,
+              actual results, expected results, and evidence.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-number">05</span>
+            <h3>Verify</h3>
+            <p>
+              Retest fixes and perform regression testing
+              to check that existing functionality still works.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SKILLS -->
     <section class="section" id="skills">
       <div class="wrap">
 
         <div class="section-heading">
           <p class="eyebrow">CAPABILITIES</p>
           <h2>Skills &amp; Tooling</h2>
+
           <p class="section-subtitle">
             Tools and testing practices I've applied in my projects.
           </p>
@@ -175,8 +314,9 @@
             <span class="skill-mark">01</span>
             <h3>Manual &amp; Exploratory Testing</h3>
             <p>
-              Test case design, exploratory testing, defect reporting,
-              regression testing, and test evidence.
+              Test case design, exploratory testing,
+              defect reporting, regression testing,
+              and test evidence.
             </p>
           </article>
 
@@ -184,8 +324,8 @@
             <span class="skill-mark">02</span>
             <h3>Web Automation</h3>
             <p>
-              Playwright, TypeScript, JavaScript, Page Object Model,
-              and cross-browser testing.
+              Playwright, TypeScript, JavaScript,
+              Page Object Model, and cross-browser testing.
             </p>
           </article>
 
@@ -202,7 +342,7 @@
             <span class="skill-mark">04</span>
             <h3>Game QA</h3>
             <p>
-              Gameplay testing, state validation, reproduction steps,
+              Gameplay testing, state validation,
               bug isolation, and regression testing.
             </p>
           </article>
@@ -211,7 +351,7 @@
             <span class="skill-mark">05</span>
             <h3>Tools &amp; Workflow</h3>
             <p>
-              Git, GitHub, GitHub Actions, Jira concepts,
+              Git, GitHub, GitHub Actions, Jira,
               Linux, and Agile/Scrum workflows.
             </p>
           </article>
@@ -230,6 +370,7 @@
         <div class="tags">
           <span>Manual Testing</span>
           <span>Exploratory Testing</span>
+          <span>Functional Testing</span>
           <span>Regression Testing</span>
           <span>Playwright</span>
           <span>TypeScript</span>
@@ -246,13 +387,14 @@
     </section>
 
 
-    <!-- Projects -->
+    <!-- PROJECTS -->
     <section class="section" id="projects">
       <div class="wrap">
 
         <div class="section-heading">
           <p class="eyebrow">SELECTED WORK</p>
           <h2>Projects &amp; Testing Experience</h2>
+
           <p class="section-subtitle">
             Practical QA projects demonstrating testing,
             defect investigation, automation, and documentation.
@@ -261,7 +403,8 @@
 
         <div class="project-grid">
 
-          <!-- Crownfall -->
+
+          <!-- CROWNFALL -->
           <article class="project-card featured">
 
             <div class="project-top">
@@ -280,7 +423,7 @@
 
             <div class="project-stats">
               <span><b>24</b> test cases</span>
-              <span><b>10</b> bug reports</span>
+              <span><b>10</b> initial bugs fixed</span>
               <span><b>24/24</b> regression passed</span>
             </div>
 
@@ -333,10 +476,12 @@
             </div>
 
             <div class="project-actions">
-              <a class="project-link"
-                 href="https://github.com/GanzorigA24/Crownfall"
-                 target="_blank"
-                 rel="noreferrer">
+              <a
+                class="project-link"
+                href="https://github.com/GanzorigA24/Crownfall"
+                target="_blank"
+                rel="noreferrer"
+              >
                 View GitHub Repository ↗
               </a>
             </div>
@@ -344,7 +489,7 @@
           </article>
 
 
-          <!-- OrangeHRM -->
+          <!-- ORANGEHRM -->
           <article class="project-card">
 
             <div class="project-top">
@@ -362,21 +507,31 @@
 
             <div class="project-stats">
               <span><b>53</b> manual cases</span>
-              <span><b>27/27</b> automated executions passed</span>
+              <span><b>51</b> passed</span>
+              <span><b>2</b> blocked</span>
+              <span><b>27/27</b> automation executions passed</span>
             </div>
 
             <div class="tags">
               <span>Playwright</span>
               <span>TypeScript</span>
               <span>API Testing</span>
-              <span>Postman</span>
+              <span>Page Object Model</span>
+              <span>Cross-browser</span>
             </div>
 
+            <p class="project-footnote">
+              The two blocked manual cases required additional
+              user permissions that were unavailable in the demo account.
+            </p>
+
             <div class="project-actions">
-              <a class="project-link"
-                 href="https://github.com/GanzorigA24/OrangeHRM_QA_Portfolio"
-                 target="_blank"
-                 rel="noreferrer">
+              <a
+                class="project-link"
+                href="https://github.com/GanzorigA24/OrangeHRM_QA_Portfolio"
+                target="_blank"
+                rel="noreferrer"
+              >
                 View GitHub Repository ↗
               </a>
             </div>
@@ -384,7 +539,7 @@
           </article>
 
 
-          <!-- Navch -->
+          <!-- NAVCH -->
           <article class="project-card">
 
             <div class="project-top">
@@ -397,27 +552,38 @@
             <p>
               Exploratory and manual testing of an Android
               marketplace application, including authentication,
-              product and cart flows, address handling,
-              checkout, and profile behavior.
+              product browsing, shopping cart, address management,
+              checkout, payment, and profile behavior.
             </p>
 
             <div class="project-stats">
               <span><b>20</b> test cases</span>
-              <span><b>10</b> bug reports</span>
+              <span><b>5</b> passed</span>
+              <span><b>15</b> failed</span>
+              <span><b>10</b> documented defects</span>
             </div>
 
             <div class="tags">
               <span>Android</span>
               <span>Manual Testing</span>
               <span>Exploratory Testing</span>
+              <span>Functional Testing</span>
               <span>Bug Reporting</span>
             </div>
 
+            <p class="project-footnote">
+              Defects were documented for further investigation.
+              Failed test cases do not represent ten separate defects
+              one-to-one.
+            </p>
+
             <div class="project-actions">
-              <a class="project-link"
-                 href="https://github.com/GanzorigA24/Navch_QA_Portfolio"
-                 target="_blank"
-                 rel="noreferrer">
+              <a
+                class="project-link"
+                href="https://github.com/GanzorigA24/Navch_QA_Portfolio"
+                target="_blank"
+                rel="noreferrer"
+              >
                 View GitHub Repository ↗
               </a>
             </div>
@@ -429,7 +595,157 @@
     </section>
 
 
-    <!-- Background -->
+    <!-- BUG INVESTIGATION SPOTLIGHT -->
+    <section class="section" id="investigations">
+      <div class="wrap">
+
+        <div class="section-heading">
+          <p class="eyebrow">BEHIND THE BUG REPORT</p>
+          <h2>Bug Investigation &amp; Problem Solving</h2>
+
+          <p class="section-subtitle">
+            A closer look at how I investigated defects,
+            identified root causes, and verified fixes in Crownfall.
+          </p>
+        </div>
+
+        <div class="bug-grid">
+
+
+          <!-- BUG 005 -->
+          <article class="bug-card">
+
+            <div class="bug-card-top">
+              <span class="bug-id">CROWNFALL · BUG-005</span>
+              <span class="bug-status">FIXED &amp; RETESTED</span>
+            </div>
+
+            <h3>Enemy Swordsmen Ignore Player Miners</h3>
+
+            <div class="bug-detail">
+              <span class="bug-label">THE PROBLEM</span>
+              <p>
+                Enemy swordsmen walked past player miners
+                without recognizing them as valid targets.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">ROOT CAUSE</span>
+              <p>
+                The PlayerMiner prefab was missing the
+                UnitCombat component used by enemy target detection.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">THE FIX</span>
+              <p>
+                Added UnitCombat to the PlayerMiner prefab,
+                assigned the Player team, and disabled the miner's
+                own combat behavior. Also corrected its health-bar
+                update behavior.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">VERIFICATION</span>
+              <p>
+                The original defect was retested successfully.
+              </p>
+            </div>
+
+            <a
+              class="project-link"
+              href="https://github.com/GanzorigA24/Crownfall/blob/main/Documentation/QA/Bug_Reports/BUG-005_Enemy_Swordsman_Ignores_Player_Miners.md"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Read Full Bug Report ↗
+            </a>
+
+          </article>
+
+
+          <!-- BUG 003 -->
+          <article class="bug-card">
+
+            <div class="bug-card-top">
+              <span class="bug-id">CROWNFALL · BUG-003</span>
+              <span class="bug-status">FIXED &amp; RETESTED</span>
+            </div>
+
+            <h3>Swordsman Recruitment Fails After Death</h3>
+
+            <div class="bug-detail">
+              <span class="bug-label">THE PROBLEM</span>
+              <p>
+                After the initial player swordsman died,
+                recruiting another deducted 50 gold but
+                did not spawn a new unit.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">ROOT CAUSE</span>
+              <p>
+                The recruitment process did not safely handle
+                a destroyed or invalid unit reference.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">THE FIX</span>
+              <p>
+                Updated RecruitmentManager.cs with reference
+                validation, safer unit counting, and improved
+                recruitment handling.
+              </p>
+            </div>
+
+            <div class="bug-detail">
+              <span class="bug-label">VERIFICATION</span>
+              <p>
+                The recruitment scenario was retested successfully.
+              </p>
+            </div>
+
+            <a
+              class="project-link"
+              href="https://github.com/GanzorigA24/Crownfall/blob/main/Documentation/QA/Bug_Reports/BUG-003_Swordsman_Recruitment_After_Death.md"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Read Full Bug Report ↗
+            </a>
+
+          </article>
+
+        </div>
+
+        <p class="bug-note">
+          <strong>Known follow-up:</strong>
+          Regression testing also recorded a separate enemy AI
+          target-prioritization issue that remains open for investigation.
+          It is documented in the Crownfall regression report.
+        </p>
+
+        <div class="center-link">
+          <a
+            class="project-link"
+            href="https://github.com/GanzorigA24/Crownfall/tree/main/Documentation/QA"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Explore Crownfall QA Documentation ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EDUCATION -->
     <section class="section" id="experience">
       <div class="narrow">
 
@@ -441,25 +757,35 @@
         <div class="timeline">
 
           <div class="timeline-item">
+
             <span class="timeline-dot"></span>
-            <p class="timeline-date">EDUCATION</p>
+
+            <p class="timeline-date">EXPECTED MAY 2027</p>
+
             <h3>B.S. in Computer Science — In Progress</h3>
+
             <p>
-              Developing a foundation in software development,
-              programming, problem-solving, and software quality
-              through academic coursework.
+              Saint Cloud State University. Building a foundation
+              in software development, programming, problem-solving,
+              and software quality through academic coursework.
             </p>
+
           </div>
 
           <div class="timeline-item">
+
             <span class="timeline-dot"></span>
+
             <p class="timeline-date">INDEPENDENT PROJECTS</p>
+
             <h3>QA Portfolio Development</h3>
+
             <p>
               Building and testing web, mobile, and game applications.
               Creating test cases, documenting defects, executing
               regression tests, and developing automated tests.
             </p>
+
           </div>
 
         </div>
@@ -467,7 +793,7 @@
     </section>
 
 
-    <!-- Contact -->
+    <!-- CONTACT -->
     <section class="section contact-section" id="contact">
       <div class="narrow center">
 
@@ -482,23 +808,31 @@
           Feel free to reach out.
         </p>
 
-        <a class="btn btn-gold"
-           href="mailto:ganzorigarvinbileg1@gmail.com">
+        <a
+          class="btn btn-gold"
+          href="mailto:ganzorigarvinbileg1@gmail.com?subject=QA%20Opportunity%20Inquiry"
+        >
           Email Me ↗
         </a>
 
         <div class="contact-links">
-          <a href="https://github.com/GanzorigA24"
-             target="_blank"
-             rel="noreferrer">
+
+          <a
+            href="https://github.com/GanzorigA24"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub ↗
           </a>
 
-          <a href="https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/"
-             target="_blank"
-             rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn ↗
           </a>
+
         </div>
 
       </div>
@@ -506,11 +840,16 @@
 
   </main>
 
-  <!-- Footer -->
+
+  <!-- FOOTER -->
   <footer class="footer wrap">
+
     <span>© 2027 Ganzorig Arvinbileg</span>
+
     <span>QA · AUTOMATION · QUALITY</span>
+
   </footer>
+
 
   <script src="script.js"></script>
 
