@@ -6,11 +6,11 @@ Personal portfolio showcasing hands-on experience in software quality assurance,
 
 ## About Me
 
-I'm a Computer Science student at Saint Cloud State University, expecting to graduate in May 2027. I'm focused on building a career in software quality assurance through practical testing projects.
+I'm a Computer Science student at Saint Cloud State University, expecting to graduate in May 2027. I'm focused on software quality assurance and building practical experience through independent testing projects.
 
 My experience includes testing web applications, Android applications, and Unity games. I enjoy exploring application behavior, identifying unexpected results, investigating root causes, documenting defects, verifying fixes, and creating automated tests.
 
-I'm currently seeking an entry-level QA Engineer opportunity where I can continue developing my testing and automation skills.
+I'm interested in opportunities and collaborations across software quality assurance, manual testing, automation, and game QA. I'm always looking to contribute, learn, and help improve software quality.
 
 ## QA Portfolio Overview
 
@@ -123,10 +123,10 @@ I follow a structured testing process across my projects:
 
 ## Contact
 
-- **Email:** [ganzorigarvinbileg1@gmail.com](mailto:ganzorigarvinbileg1@gmail.com)
-- **LinkedIn:** [linkedin.com/in/ganzorig-arvinbileg-3bb9a3337](https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/)
-- **GitHub:** [github.com/GanzorigA24](https://github.com/GanzorigA24)
-- **Portfolio:** [Visit my website](https://ganzoriga24.github.io/ganzorigarvinbileg.github.io/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D6B45C?style=for-the-badge&logo=gmail&logoColor=181818)](mailto:ganzorigarvinbileg1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganzorig-arvinbileg-3bb9a3337/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GanzorigA24)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-D6B45C?style=for-the-badge&logo=googlechrome&logoColor=181818)](https://ganzoriga24.github.io/ganzorigarvinbileg.github.io/)
 
 ## Run Locally
 
@@ -134,15 +134,3 @@ I follow a structured testing process across my projects:
 
    ```bash
    git clone https://github.com/GanzorigA24/ganzorigarvinbileg.github.io.git
-   ```
-
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-No build tools or package installation are required.
-
-## Deployment
-
-This portfolio is hosted using GitHub Pages.
-
-The website is deployed from the `main` branch using the repository root directory as the publishing source.
