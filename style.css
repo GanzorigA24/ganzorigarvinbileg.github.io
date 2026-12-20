@@ -460,7 +460,7 @@ a {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: 1fr;
   gap: 18px;
   margin-top: 48px;
 }
@@ -482,7 +482,7 @@ a {
 }
 
 .project-card.featured {
-  grid-column: span 2;
+  grid-column: auto;
 }
 
 .project-top {
